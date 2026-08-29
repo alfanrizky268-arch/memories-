@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Untukk Princess 🤍🤍</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Poppins:wght@300;400;500&family=Great+Vibes&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    min-height:100vh;
+    background:
+        radial-gradient(circle at 20% 10%,#6b3147 0%,transparent 30%),
+        radial-gradient(circle at 80% 90%,#542238 0%,transparent 30%),
+        linear-gradient(135deg,#10070c,#29111c,#12070d);
+
+    color:white;
+    font-family:Poppins,sans-serif;
+    overflow-x:hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+.background{
+    position:fixed;
+    inset:0;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.particle{
+    position:absolute;
+    color:#e8b7c4;
+    opacity:.35;
+    animation:floatUp linear infinite;
+}
+
+@keyframes floatUp{
+    from{
+        transform:translateY(110vh) rotate(0deg);
+        opacity:0;
+    }
+    20%{opacity:.35}
+    100%{
+        transform:translateY(-20vh) rotate(360deg);
+        opacity:0;
+    }
+}
+
+/* ================= MAIN ================= */
+
+.container{
+    position:relative;
+    z-index:2;
+
+    width:100%;
+    max-width:950px;
+
+    margin:auto;
+
+    padding:70px 20px 100px;
+
+    text-align:center;
+}
+
+/* ================= HEADER ================= */
+
+.subtitle{
+    font-size:11px;
+    letter-spacing:5px;
+    color:#dba8b6;
+    text-transform:uppercase;
+}
+
+h1{
+    font-family:"Great Vibes",cursive;
+    font-weight:400;
+    font-size:70px;
+    margin:12px 0;
+}
+
+.intro{
+    max-width:600px;
+    margin:0 auto;
+
+    color:#d7bec6;
+    line-height:1.9;
+    font-size:14px;
+}
+
+.line{
+    width:80px;
+    height:1px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        #d9a7b3,
+        transparent
+    );
+
+    margin:28px auto 55px;
+}
+
+/* ================= VIDEO GRID ================= */
+
+.gallery{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:28px;
+}
+
+/* ================= FRAME ================= */
+
+.video-item{
+    position:relative;
+}
+
+/* Outer gold frame */
+
+.frame{
+    position:relative;
+
+    padding:12px;
+
+    border-radius:18px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #7b5422,
+            #f5d58a,
+            #a66d2c,
+            #ffe6a3,
+            #80521e
+        );
+
+    box-shadow:
+        0 15px 40px rgba(0,0,0,.45),
+        0 0 30px rgba(221,173,88,.12);
+
+    transition:.5s;
+}
+
+/* Inner frame */
+
+.frame-inner{
+    position:relative;
+
+    padding:5px;
+
+    background:#160b10;
+
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+/* Video */
+
+.frame video{
+    display:block;
+
+    width:100%;
+    aspect-ratio:9/14;
+
+    object-fit:cover;
+
+    border-radius:6px;
+
+    filter:saturate(.95);
+
+    pointer-events:none;
+}
+
+/* Frame shine */
+
+.frame:before{
+    content:"";
+
+    position:absolute;
+
+    inset:4px;
+
+    border:1px solid rgba(255,232,166,.65);
+
+    border-radius:14px;
+
+    pointer-events:none;
+
+    z-index:3;
+}
+
+/* Hover */
+
+.video-item:hover .frame{
+    transform:
+        translateY(-10px)
+        rotate(-1deg);
+
+    box-shadow:
+        0 25px 55px rgba(0,0,0,.55),
+        0 0 35px rgba(235,190,100,.25);
+}
+
+/* ================= ORNAMENT ================= */
+
+.corner{
+    position:absolute;
+
+    z-index:5;
+
+    color:#f5d78f;
+
+    font-size:22px;
+
+    text-shadow:
+        0 0 10px rgba(255,210,120,.5);
+}
+
+.tl{
+    top:-13px;
+    left:-8px;
+}
+
+.tr{
+    top:-13px;
+    right:-8px;
+}
+
+.bl{
+    bottom:-13px;
+    left:-8px;
+}
+
+.br{
+    bottom:-13px;
+    right:-8px;
+}
+
+/* ================= CARD TEXT ================= */
+
+.title{
+    margin-top:20px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:27px;
+
+    color:#f1d8dd;
+}
+
+.desc{
+    margin-top:5px;
+
+    color:#ad929a;
+
+    font-size:12px;
+}
+
+/* ================= BUTTON ================= */
+
+.watch{
+    display:inline-flex;
+
+    align-items:center;
+    justify-content:center;
+
+    gap:8px;
+
+    margin-top:15px;
+
+    padding:11px 22px;
+
+    border:1px solid rgba(241,202,120,.5);
+
+    border-radius:50px;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(197,132,151,.3),
+            rgba(119,64,84,.3)
+        );
+
+    color:#f4dce1;
+
+    font-family:Poppins;
+
+    font-size:12px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.watch:hover{
+    background:rgba(225,173,94,.18);
+
+    transform:scale(1.06);
+
+    box-shadow:
+        0 0 25px rgba(226,180,90,.18);
+}
+
+/* ================= FOOTER ================= */
+
+.footer{
+    margin-top:70px;
+
+    font-family:"Cormorant Garamond",serif;
+
+    font-size:24px;
+
+    color:#d6bbc2;
+}
+
+.footer span{
+    color:#e5afbc;
+}
+
+/* ================= MODAL ================= */
+
+.modal{
+    position:fixed;
+
+    inset:0;
+
+    z-index:100;
+
+    display:none;
+
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+
+    background:rgba(6,2,5,.94);
+
+    backdrop-filter:blur(15px);
+}
+
+.modal.active{
+    display:flex;
+}
+
+.video-wrapper{
+    position:relative;
+
+    padding:10px;
+
+    border-radius:20px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #765020,
+            #f4d17d,
+            #9b6526,
+            #ffe7a2
+        );
+
+    box-shadow:
+        0 30px 100px rgba(0,0,0,.8);
+}
+
+.video-wrapper video{
+    display:block;
+
+    max-width:85vw;
+    max-height:82vh;
+
+    border-radius:12px;
+
+    background:#000;
+}
+
+.close{
+    position:fixed;
+
+    top:20px;
+    right:20px;
+
+    width:46px;
+    height:46px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(255,255,255,.3);
+
+    background:rgba(255,255,255,.1);
+
+    color:white;
+
+    font-size:25px;
+
+    cursor:pointer;
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:750px){
+
+    .container{
+        padding-top:55px;
+    }
+
+    h1{
+        font-size:55px;
+    }
+
+    .gallery{
+        grid-template-columns:1fr;
+        max-width:330px;
+        margin:auto;
+    }
+
+    .frame video{
+        aspect-ratio:9/14;
+    }
+
+    .line{
+        margin-bottom:40px;
+    }
+}
+</style>
+</head>
+
+
+<body>
+
+
+<!-- BACKGROUND PARTICLES -->
+
+<div class="background" id="background"></div>
+
+
+<div class="container">
+
+
+    <!-- ================= HEADER ================= -->
+
+    <div class="subtitle">
+        a little something for you
+    </div>
+
+    <h1>
+        For You, Beautiful ❤️
+    </h1>
+
+    <p class="intro">
+
+     princesskuu inii sangattt cantikk akuu mungkinn nggakk bisaa menjelaskann soalnyaa cantikk bangett😭🤍🤍
+
+        <br><br>
+
+        Jadi kali ini...
+        biarkan tiga video ini yang menjelaskannya.
+
+    </p>
+
+    <div class="line"></div>
+
+
+    <!-- ================= VIDEO 1 ================= -->
+
+    <div class="gallery">
+
+
+        <div class="video-item">
+
+            <div class="frame">
+
+                <div class="corner tl">✦</div>
+                <div class="corner tr">♡</div>
+                <div class="corner bl">♡</div>
+                <div class="corner br">✦</div>
+
+                <div class="frame-inner">
+
+                    <video
+                        src="video1.mp4"
+                        muted
+                        preload="metadata">
+                    </video>
+
+                </div>
+
+            </div>
+
+            <div class="title">
+                Senyummu ❤️
+            </div>
+
+            <div class="desc">
+                Sesuatu yang selalu terlihat indahh yaa my princess 😋
+            </div>
+
+            <button
+                class="watch"
+                onclick="openVideo('video1.mp4')">
+
+                ▶ &nbsp; Lihat Video
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= VIDEO 2 ================= -->
+
+
+        <div class="video-item">
+
+            <div class="frame">
+
+                <div class="corner tl">✦</div>
+                <div class="corner tr">♡</div>
+                <div class="corner bl">♡</div>
+                <div class="corner br">✦</div>
+
+                <div class="frame-inner">
+
+                    <video
+                        src="video2.mp4"
+                        muted
+                        preload="metadata">
+                    </video>
+
+                </div>
+
+            </div>
+
+            <div class="title">
+                Tatapanmu ✨
+            </div>
+
+            <div class="desc">
+                Ada sesuatu yang sulit dijelaskann olehh kataa jadii lewatt videoo ajaa
+            </div>
+
+            <button
+                class="watch"
+                onclick="openVideo('video2.mp4')">
+
+                ▶ &nbsp; Lihat Video
+
+            </button>
+
+        </div>
+
+
+        <!-- ================= VIDEO 3 ================= -->
+
+
+        <div class="video-item">
+
+            <div class="frame">
+
+                <div class="corner tl">✦</div>
+                <div class="corner tr">♡</div>
+                <div class="corner bl">♡</div>
+                <div class="corner br">✦</div>
+
+                <div class="frame-inner">
+
+                    <video
+                        src="video3.mp4"
+                        muted
+                        preload="metadata">
+                    </video>
+
+                </div>
+
+            </div>
+
+            <div class="title">
+                semangatt yaa princess haruss kuatt kann adaa akuu💗
+            </div>
+
+            <div class="desc">
+                Karenaa kamuu memangg seiindahh ituu dann sekuatt ituu akuu yakinn
+            </div>
+
+            <button
+                class="watch"
+                onclick="openVideo('video3.mp4')">
+
+                ▶ &nbsp; Lihat Video
+
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <div class="footer">
+
+        "Kalauu cantikk kann bisaa dilihattt dariii mataa,
+
+        <br>
+
+        mungkinn kamuu adalahh alasann
+        kenapaa akua sukaaa melihattt."
+
+        <br><br>
+
+        <span>
+            ❤️ From me, for you.
+        </span>
+
+    </div>
+
+</div>
+
+
+<!-- ================= VIDEO POPUP ================= -->
+
+<div
+    class="modal"
+    id="modal"
+    onclick="closeOutside(event)">
+
+    <button
+        class="close"
+        onclick="closeVideo()">
+        ×
+    </button>
+
+    <div class="video-wrapper">
+
+        <video
+            id="player"
+            controls
+            playsinline
+            onclick="event.stopPropagation()">
+        </video>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/* ================= PARTICLES ================= */
+
+const bg =
+document.getElementById("background");
+
+const symbols = [
+    "♡","♥","✦","✧","❀"
+];
+
+for(let i=0;i<45;i++){
+
+    const p =
+        document.createElement("div");
+
+    p.className="particle";
+
+    p.innerHTML =
+        symbols[
+            Math.floor(
+                Math.random()*symbols.length
+            )
+        ];
+
+    p.style.left =
+        Math.random()*100+"%";
+
+    p.style.fontSize =
+        (10+Math.random()*18)+"px";
+
+    p.style.animationDuration =
+        (7+Math.random()*10)+"s";
+
+    p.style.animationDelay =
+        Math.random()*10+"s";
+
+    bg.appendChild(p);
+}
+
+
+/* ================= VIDEO ================= */
+
+const modal =
+    document.getElementById("modal");
+
+const player =
+    document.getElementById("player");
+
+
+function openVideo(file){
+
+    player.src = file;
+
+    modal.classList.add("active");
+
+    player.play().catch(()=>{});
+
+}
+
+
+function closeVideo(){
+
+    player.pause();
+
+    player.removeAttribute("src");
+
+    player.load();
+
+    modal.classList.remove("active");
+
+}
+
+
+function closeOutside(event){
+
+    if(event.target === modal){
+
+        closeVideo();
+
+    }
+
+}
+
+
+document.addEventListener(
+    "keydown",
+    function(event){
+
+        if(event.key === "Escape"){
+
+            closeVideo();
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+</html>
